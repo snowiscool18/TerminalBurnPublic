@@ -1,6 +1,6 @@
 # Privacy Policy — Terminal Burn
 
-*Last updated: December 26, 2026*
+*Last updated: December 31, 2026*
 
 **Terminal Burn** respects your privacy. This policy explains what information the app handles and how it is stored.
 
